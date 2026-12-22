@@ -1,0 +1,12 @@
+{
+ "name": "night-maze-server",
+ "scripts": {
+  "start": "node server.js"
+ },
+ "dependencies": {
+  "socket.io": "4.8.1"
+ },
+ "engines": {
+  "node": ">=18"
+ }
+}
